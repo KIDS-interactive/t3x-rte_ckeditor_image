@@ -37,9 +37,6 @@
         }
     },
     "extra": {
-        "branch-alias": {
-            "dev-kids": "v12.0.x-dev"
-        },
         "typo3/cms": {
             "extension-key": "rte_ckeditor_image",
             "web-dir": ".Build/Web"
